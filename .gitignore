@@ -1,0 +1,47 @@
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Submissions data
+submissions/*.json
+submissions/*.csv
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Temporary files
+*.tmp
+temp/
+
+# Archive folder (non-essential dev files)
+Archive/
+
+# Videos folder
+Videos/
+
+# Zone.Identifier files (Windows/WSL)
+*:Zone.Identifier

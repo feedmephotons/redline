@@ -1,0 +1,23 @@
+# Robots.txt for Redline Demolition
+# Allow all crawlers
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.redlinedemolition.com/sitemap.xml
+
+# Crawl-delay (optional - helps prevent server overload)
+Crawl-delay: 1
+
+# Disallow admin and submission directories
+Disallow: /submissions/
+Disallow: /admin.php
+Disallow: /submissions.php
+Disallow: /send-email.php
+Disallow: /test-email.php
+
+# Allow crawling of CSS and JS files
+Allow: /css/
+Allow: /js/
+Allow: /images/
